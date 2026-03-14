@@ -1,0 +1,23 @@
+#Explorer{
+    background-color: rgb(34, 77, 2);
+    float: right;
+    padding: 30px;
+    font-weight: bolder;
+    color: green;
+    position: sticky;
+    box-shadow: 0px 0px 15px rgb(41, 206, 8), 0px 0px 15px black inset;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.explore{
+    overflow: auto;
+}

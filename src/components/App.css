@@ -1,0 +1,18 @@
+.App{
+  background-color: rgba(240, 248, 255, 0.374);
+  padding: 5px;
+  border-radius: 5px;
+  border: solid rgb(47, 46, 46) 2px;
+  box-shadow: 0px 0px 15px black,0px 0px 15px black inset;
+}
+button{
+  background-color: rgba(240, 248, 255, 0.397);
+  color: rgb(9, 240, 240);
+  border-radius: 5px;
+}
+input{
+  background-color: aliceblue;
+  border-radius: 5px;
+  padding: 2px;
+  color: black;
+}

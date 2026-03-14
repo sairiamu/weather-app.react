@@ -1,0 +1,85 @@
+/*
+.CityCard {
+    background-color: rgba(240, 248, 255, 0.42);
+    max-width: 25%;
+    border-radius: 5px;
+    padding: 5px;
+}
+*/
+.WeatherDetails{
+    color: silver;
+    display: flex;
+    flex: 1;
+    justify-content: space-around;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.WeatherDetails div{
+    width: 10%;
+    height: 20vh;
+    background-color: rgba(0, 255, 255, 0.31);
+    border-radius: 5px;
+}
+.WeatherDetails div:hover{
+    background-color: aqua;
+}
+.Header{
+    width: 100%;
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    color: aliceblue;
+    font-weight: bolder;
+}
+.more{
+    display: grid;
+    grid-template-rows: repeat(2,1fr);
+    gap: 5px;
+}
+.more div{
+    background-color: aliceblue;
+    border-radius: 5px;
+    padding: 10px 2px;
+}
+
+/* SearchField styles */
+.input {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.input input {
+    padding: 10px 15px;
+    border: 2px solid #4CAF50;
+    border-radius: 25px;
+    font-size: 16px;
+    background-color: #f1f8e9;
+    color: #2e7d32;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input input:focus {
+    border-color: #388e3c;
+    background-color: #e8f5e8;
+    box-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
+}
+
+.input button {
+    padding: 10px 20px;
+    background: linear-gradient(45deg, #4CAF50, #66BB6A);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.input button:hover {
+    background: linear-gradient(45deg, #388e3c, #4CAF50);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
