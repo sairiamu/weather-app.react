@@ -1,85 +1,279 @@
-/*
+/* CityCard Container */
 .CityCard {
-    background-color: rgba(240, 248, 255, 0.42);
-    max-width: 25%;
-    border-radius: 5px;
-    padding: 5px;
-}
-*/
-.WeatherDetails{
-    color: silver;
-    display: flex;
-    flex: 1;
-    justify-content: space-around;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-}
-.WeatherDetails div{
-    width: 10%;
-    height: 20vh;
-    background-color: rgba(0, 255, 255, 0.31);
-    border-radius: 5px;
-}
-.WeatherDetails div:hover{
-    background-color: aqua;
-}
-.Header{
-    width: 100%;
-    display: flex;
-    flex: 1;
-    justify-content: space-between;
-    color: aliceblue;
-    font-weight: bolder;
-}
-.more{
-    display: grid;
-    grid-template-rows: repeat(2,1fr);
-    gap: 5px;
-}
-.more div{
-    background-color: aliceblue;
-    border-radius: 5px;
-    padding: 10px 2px;
+  max-width: 800px;
+  width: 100%;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 252, 0.95) 100%);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 0 auto;
 }
 
-/* SearchField styles */
+/* Header Section */
+.Header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--accent);
+}
+
+.CityName p,
+.Country p {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.CityName p {
+  color: var(--accent);
+  font-size: 1.4rem;
+}
+
+/* Weather Details Grid */
+.WeatherDetails {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.WeatherDetails div {
+  background: linear-gradient(135deg, rgba(56, 161, 105, 0.1) 0%, rgba(104, 211, 145, 0.1) 100%);
+  border: 1px solid rgba(56, 161, 105, 0.2);
+  border-radius: 15px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
+}
+
+.WeatherDetails div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(56, 161, 105, 0.2);
+  background: linear-gradient(135deg, rgba(56, 161, 105, 0.15) 0%, rgba(104, 211, 145, 0.15) 100%);
+}
+
+.WeatherDetails h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.WeatherDetails div:last-child {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text);
+  text-transform: capitalize;
+}
+
+/* More/Less Button */
+.CityCard button {
+  background: linear-gradient(135deg, var(--accent), #68d391);
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(56, 161, 105, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.CityCard button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(56, 161, 105, 0.4);
+  background: linear-gradient(135deg, #2f855a, var(--accent));
+}
+
+/* More Section */
+.more {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 15px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* SearchField Styles */
+.App {
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+}
+
+.App h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.Main-header {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 250, 252, 0.9) 100%);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--text-h);
+  margin-bottom: 2rem;
+}
+
 .input {
-    display: flex;
-    gap: 10px;
-    align-items: center;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 
 .input input {
-    padding: 10px 15px;
-    border: 2px solid #4CAF50;
-    border-radius: 25px;
-    font-size: 16px;
-    background-color: #f1f8e9;
-    color: #2e7d32;
-    outline: none;
-    transition: all 0.3s ease;
+  flex: 1;
+  min-width: 200px;
+  padding: 1rem 1.5rem;
+  border: 2px solid rgba(56, 161, 105, 0.3);
+  border-radius: 50px;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--text-h);
+  outline: none;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
 }
 
 .input input:focus {
-    border-color: #388e3c;
-    background-color: #e8f5e8;
-    box-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
+  border-color: var(--accent);
+  background: rgba(255, 255, 255, 1);
+  box-shadow: 0 0 20px rgba(56, 161, 105, 0.2);
+  transform: scale(1.02);
+}
+
+.input input::placeholder {
+  color: #a0aec0;
 }
 
 .input button {
-    padding: 10px 20px;
-    background: linear-gradient(45deg, #4CAF50, #66BB6A);
-    color: white;
-    border: none;
-    border-radius: 25px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, var(--accent), #68d391);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(56, 161, 105, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
 }
 
 .input button:hover {
-    background: linear-gradient(45deg, #388e3c, #4CAF50);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(56, 161, 105, 0.4);
+  background: linear-gradient(135deg, #2f855a, var(--accent));
+}
+
+/* Loading and Error States */
+.App p {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .CityCard {
+    padding: 1.5rem;
+    margin: 0 1rem;
+  }
+
+  .Header {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+
+  .WeatherDetails {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+  }
+
+  .WeatherDetails div {
+    padding: 1rem;
+  }
+
+  .WeatherDetails h3 {
+    font-size: 1.5rem;
+  }
+
+  .App h2 {
+    font-size: 2.5rem;
+  }
+
+  .Main-header {
+    padding: 1.5rem;
+  }
+
+  .title {
+    font-size: 1.3rem;
+  }
+
+  .input {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .input input {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .input button {
+    width: 100%;
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .CityCard {
+    padding: 1rem;
+    margin: 0 0.5rem;
+  }
+
+  .WeatherDetails {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .WeatherDetails div {
+    padding: 0.8rem;
+  }
+
+  .App h2 {
+    font-size: 2rem;
+  }
+
+  .Main-header {
+    padding: 1rem;
+  }
+
+  .title {
+    font-size: 1.1rem;
+  }
 }

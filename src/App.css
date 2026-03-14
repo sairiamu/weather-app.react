@@ -1,23 +1,105 @@
-#Explorer{
-    background-color: rgb(34, 77, 2);
-    float: right;
-    padding: 30px;
-    font-weight: bolder;
-    color: green;
-    position: sticky;
-    box-shadow: 0px 0px 15px rgb(41, 206, 8), 0px 0px 15px black inset;
-    animation: float 3s ease-in-out infinite;
+/* Main App Layout */
+.SearchField {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 50%, #bae6fd 100%);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.cityCard {
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 60vh;
+}
+
+.explore {
+  overflow: auto;
+  background: linear-gradient(135deg, #1a365d 0%, #2d3748 50%, #1a365d 100%);
+  min-height: 100vh;
+}
+
+/* Explorer Button - Floating Action */
+#Explorer {
+  position: fixed;
+  top: 2rem;
+  right: 2rem;
+  background: linear-gradient(135deg, #38a169, #68d391);
+  color: white;
+  border: none;
+  padding: 1rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  box-shadow: 0 8px 32px rgba(56, 161, 105, 0.3);
+  transition: all 0.3s ease;
+  z-index: 1000;
+  animation: float 4s ease-in-out infinite;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+#Explorer:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 40px rgba(56, 161, 105, 0.4);
+  background: linear-gradient(135deg, #2f855a, #38a169);
 }
 
 @keyframes float {
-    0%, 100% {
-        transform: translateY(0px);
-    }
-    50% {
-        transform: translateY(-10px);
-    }
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
 }
 
-.explore{
-    overflow: auto;
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .SearchField {
+    padding: 1rem;
+    min-height: 100vh;
+  }
+
+  .cityCard {
+    padding: 1rem;
+    min-height: auto;
+  }
+
+  #Explorer {
+    top: 1rem;
+    right: 1rem;
+    padding: 0.8rem 1.2rem;
+    font-size: 0.8rem;
+    border-radius: 40px;
+  }
+
+  #Explorer:hover {
+    transform: translateY(-2px) scale(1.02);
+  }
+}
+
+@media (max-width: 480px) {
+  .SearchField {
+    padding: 0.5rem;
+  }
+
+  .cityCard {
+    padding: 0.5rem;
+  }
+
+  #Explorer {
+    position: fixed;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.6rem 1rem;
+    font-size: 0.7rem;
+    border-radius: 30px;
+  }
 }
